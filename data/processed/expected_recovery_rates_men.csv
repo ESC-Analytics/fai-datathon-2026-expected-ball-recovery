@@ -1,0 +1,38 @@
+duel_type,situation,third,width,n,rate
+50/50,failed to win it,Att,central,15,0.4666666666666667
+50/50,failed to win it,Att,wide,8,0.25
+50/50,failed to win it,Def,central,65,0.23076923076923078
+50/50,failed to win it,Def,wide,43,0.20930232558139536
+50/50,failed to win it,Mid,central,40,0.175
+50/50,failed to win it,Mid,wide,38,0.18421052631578946
+50/50,lost the ball,Att,central,72,0.2916666666666667
+50/50,lost the ball,Att,wide,47,0.2553191489361702
+50/50,lost the ball,Def,central,15,0.0
+50/50,lost the ball,Def,wide,10,0.1
+50/50,lost the ball,Mid,central,41,0.3902439024390244
+50/50,lost the ball,Mid,wide,38,0.3157894736842105
+aerial,failed to win it,Att,central,34,0.5588235294117647
+aerial,failed to win it,Att,wide,17,0.47058823529411764
+aerial,failed to win it,Def,central,533,0.32082551594746717
+aerial,failed to win it,Def,wide,95,0.5157894736842106
+aerial,failed to win it,Mid,central,303,0.5643564356435643
+aerial,failed to win it,Mid,wide,168,0.4226190476190476
+aerial,lost the ball,Att,central,656,0.5609756097560976
+aerial,lost the ball,Att,wide,155,0.41935483870967744
+aerial,lost the ball,Def,central,22,0.5454545454545454
+aerial,lost the ball,Def,wide,17,0.5294117647058824
+aerial,lost the ball,Mid,central,531,0.5574387947269304
+aerial,lost the ball,Mid,wide,248,0.4274193548387097
+tackle,failed to win it,Att,central,81,0.2345679012345679
+tackle,failed to win it,Att,wide,149,0.053691275167785234
+tackle,failed to win it,Def,central,293,0.18430034129692832
+tackle,failed to win it,Def,wide,531,0.08286252354048965
+tackle,failed to win it,Mid,central,200,0.165
+tackle,failed to win it,Mid,wide,388,0.09020618556701031
+tackle,lost the ball,Att,wide,2,0.0
+take-on,lost the ball,Att,central,300,0.34
+take-on,lost the ball,Att,wide,426,0.22300469483568075
+take-on,lost the ball,Def,central,66,0.3939393939393939
+take-on,lost the ball,Def,wide,102,0.21568627450980393
+take-on,lost the ball,Mid,central,201,0.3283582089552239
+take-on,lost the ball,Mid,wide,316,0.25316455696202533
